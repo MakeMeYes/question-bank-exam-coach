@@ -77,12 +77,34 @@ python3 scripts/analyze_exam_progress.py \
 Example output:
 
 ```markdown
+# Exam Progress Analysis
+
 ## Summary
 
 - Total questions: 8
 - Attempted questions: 6
 - Coverage: 75.0%
-- Accuracy: 66.67%
+- Accuracy: 40.0%
+- Total attempts: 10
+- Wrong attempts: 6
+
+## Chapter Risk
+
+| Chapter | Coverage | Accuracy | Wrong | Repeated wrong | Last still wrong | Risk |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| 3.2 | 0.0% | 0.0% | 0 | 0 | 0 | high |
+| 2.2 | 100.0% | 0.0% | 2 | 1 | 1 | high |
+| 3.1 | 100.0% | 0.0% | 1 | 0 | 1 | high |
+| 1.1 | 100.0% | 40.0% | 3 | 1 | 1 | high |
+
+## Wrong Question Priority
+
+| Priority | Question | Chapter | Wrong | Attempts | Last still wrong |
+| --- | --- | --- | ---: | ---: | --- |
+| P0 | GC-002 | 1.1 | 2 | 3 | yes |
+| P0 | GC-005 | 2.2 | 2 | 2 | yes |
+| P0 | GC-006 | 3.1 | 1 | 1 | yes |
+| P1 | GC-001 | 1.1 | 1 | 2 | no |
 ```
 
 ## Installation
