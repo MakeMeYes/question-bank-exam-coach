@@ -1,0 +1,28 @@
+{
+  "wrongEvents": [
+    {
+      "questionId": "GC-002",
+      "selected": "D",
+      "answer": "B",
+      "time": "2026-07-31T09:05:00Z"
+    },
+    {
+      "questionId": "GC-002",
+      "selected": "A",
+      "answer": "B",
+      "time": "2026-08-01T09:05:00Z"
+    },
+    {
+      "questionId": "GC-005",
+      "selected": "C",
+      "answer": "B",
+      "time": "2026-08-02T09:05:00Z"
+    },
+    {
+      "questionId": "GC-006",
+      "selected": "B",
+      "answer": "C",
+      "time": "2026-08-02T09:10:00Z"
+    }
+  ]
+}

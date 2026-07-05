@@ -1,0 +1,44 @@
+{
+  "questions": [
+    {
+      "id": "SI-A-001",
+      "subject": "Paper A",
+      "chapter": "1.1",
+      "topic": "Core concept",
+      "answer": "A",
+      "source": "sanitized self-made sample"
+    },
+    {
+      "id": "SI-A-002",
+      "subject": "Paper A",
+      "chapter": "1.1",
+      "topic": "Definition boundary",
+      "answer": "B",
+      "source": "sanitized self-made sample"
+    },
+    {
+      "id": "SI-A-003",
+      "subject": "Paper A",
+      "chapter": "2.1",
+      "topic": "Contract rule",
+      "answer": "D",
+      "source": "sanitized self-made sample"
+    },
+    {
+      "id": "SI-B-001",
+      "subject": "Paper B",
+      "chapter": "3.1",
+      "topic": "Product feature",
+      "answer": "C",
+      "source": "sanitized self-made sample"
+    },
+    {
+      "id": "SI-B-002",
+      "subject": "Paper B",
+      "chapter": "4.1",
+      "topic": "Application rule",
+      "answer": "A",
+      "source": "sanitized self-made sample"
+    }
+  ]
+}

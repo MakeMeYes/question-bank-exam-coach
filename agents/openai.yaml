@@ -1,0 +1,4 @@
+interface:
+  display_name: "Question Bank Exam Coach"
+  short_description: "Plan and review question-bank exams"
+  default_prompt: "Use $question-bank-exam-coach to turn my question bank, progress, and wrong answers into a focused exam study plan."

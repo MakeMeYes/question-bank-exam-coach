@@ -1,0 +1,46 @@
+{
+  "questionStats": {
+    "GC-001": {
+      "attempts": 2,
+      "correct": 1,
+      "wrong": 1,
+      "lastAnswer": "C",
+      "lastAt": "2026-08-01T09:00:00Z"
+    },
+    "GC-002": {
+      "attempts": 3,
+      "correct": 1,
+      "wrong": 2,
+      "lastAnswer": "A",
+      "lastAt": "2026-08-01T09:05:00Z"
+    },
+    "GC-003": {
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastAnswer": "D",
+      "lastAt": "2026-08-01T09:10:00Z"
+    },
+    "GC-004": {
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastAnswer": "A",
+      "lastAt": "2026-08-02T09:00:00Z"
+    },
+    "GC-005": {
+      "attempts": 2,
+      "correct": 0,
+      "wrong": 2,
+      "lastAnswer": "C",
+      "lastAt": "2026-08-02T09:05:00Z"
+    },
+    "GC-006": {
+      "attempts": 1,
+      "correct": 0,
+      "wrong": 1,
+      "lastAnswer": "B",
+      "lastAt": "2026-08-02T09:10:00Z"
+    }
+  }
+}

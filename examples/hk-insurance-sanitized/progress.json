@@ -1,0 +1,28 @@
+{
+  "questionStats": {
+    "SI-A-001": {
+      "attempts": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastAnswer": "A"
+    },
+    "SI-A-002": {
+      "attempts": 4,
+      "correct": 1,
+      "wrong": 3,
+      "lastAnswer": "C"
+    },
+    "SI-A-003": {
+      "attempts": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastAnswer": "D"
+    },
+    "SI-B-001": {
+      "attempts": 2,
+      "correct": 1,
+      "wrong": 1,
+      "lastAnswer": "C"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "questions": [
+    {
+      "id": "GC-001",
+      "subject": "Regulation",
+      "chapter": "1.1",
+      "topic": "Licensing basics",
+      "answer": "C",
+      "source": "self-made sample"
+    },
+    {
+      "id": "GC-002",
+      "subject": "Regulation",
+      "chapter": "1.1",
+      "topic": "Registered roles",
+      "answer": "B",
+      "source": "self-made sample"
+    },
+    {
+      "id": "GC-003",
+      "subject": "Regulation",
+      "chapter": "1.2",
+      "topic": "Disclosure",
+      "answer": "D",
+      "source": "self-made sample"
+    },
+    {
+      "id": "GC-004",
+      "subject": "Product",
+      "chapter": "2.1",
+      "topic": "Product categories",
+      "answer": "A",
+      "source": "self-made sample"
+    },
+    {
+      "id": "GC-005",
+      "subject": "Product",
+      "chapter": "2.2",
+      "topic": "Suitability",
+      "answer": "B",
+      "source": "self-made sample"
+    },
+    {
+      "id": "GC-006",
+      "subject": "Ethics",
+      "chapter": "3.1",
+      "topic": "Conflict handling",
+      "answer": "C",
+      "source": "self-made sample"
+    },
+    {
+      "id": "GC-007",
+      "subject": "Ethics",
+      "chapter": "3.2",
+      "topic": "Client communication",
+      "answer": "D",
+      "source": "self-made sample"
+    },
+    {
+      "id": "GC-008",
+      "subject": "Ethics",
+      "chapter": "3.2",
+      "topic": "Record keeping",
+      "answer": "A",
+      "source": "self-made sample"
+    }
+  ]
+}
