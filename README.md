@@ -117,6 +117,19 @@ cp -R question-bank-exam-coach ~/.codex/skills/
 
 Then invoke it with `$question-bank-exam-coach`.
 
+## Usage and Feedback
+
+If this skill helps with your exam prep workflow, please star the repository so others can find it.
+
+Open an issue if you want to share:
+
+- The type of question-bank exam you tried it with.
+- Which input format worked or did not work for your materials.
+- Whether the chapter-risk and wrong-question priority output matched your review process.
+- Bugs, unclear instructions, or missing examples.
+
+Please do not upload proprietary question banks, paid course materials, real exam answer keys, personal data, or secrets in issues or pull requests.
+
 ## Repository Contents
 
 - `SKILL.md`: Triggering and workflow instructions.
